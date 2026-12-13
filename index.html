@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Roots Cafe & Roastery in Ismailia - Specialty coffee, roastery, iced & hot drinks, bakery, desserts, and fresh sandwiches." />
+  <title>Roots Cafe &amp; Roastery | Ismailia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-box" aria-label="Roots Cafe & Roastery">
+        <img
+          src="/images/logo.png"
+          alt="Roots Cafe & Roastery Logo"
+          class="brand-logo"
+          onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='inline-flex';"
+        />
+        <span id="logoFallback" class="brand-fallback" style="display: none;">
+          <svg viewBox="0 0 36 36" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M18 32V8" stroke-linecap="round" />
+            <path d="M18 22c-6 0-9-3.5-9-8 5.5 0 9 3.5 9 8Z" />
+            <path d="M18 17c6 0 9-3.5 9-8-5.5 0-9 3.5-9 8Z" />
+            <path d="M18 26c-4.5 0-7-2.5-7-6 4 0 7 2.5 7 6Z" />
+          </svg>
+          <span>ROOTS</span>
+        </span>
+        <div class="brand-text">
+          <strong>ROOTS</strong>
+          <small>Cafe &amp; Roastery · Ismailia</small>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Space</a>
+        <a href="#reservation">Reserve</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-outline" id="openCartBtn" aria-label="Open order bag">
+          Order (<span id="cartCount">0</span>)
+        </button>
+        <button type="button" class="menu-toggle" id="menuToggleBtn" aria-label="Toggle menu" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Space</a>
+      <a href="#reservation">Reserve</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">Coffee House &amp; Roastery · Ismailia</span>
+          <h1>Where good coffee meets warm mornings and late nights.</h1>
+          <p>
+            At <strong>Roots Cafe &amp; Roastery</strong>, enjoy specialty coffee, signature cold and hot drinks, fresh bakery, desserts, and handcrafted sandwiches in a calm, welcoming space.
+          </p>
+          <div class="hero-cta">
+            <a href="#menu" class="btn btn-primary">Explore Full Menu</a>
+            <a href="#reservation" class="btn btn-secondary">Book a Table</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>4.5 ★</strong>
+              <span>330+ Google Reviews</span>
+            </div>
+            <div>
+              <strong>1:30 AM</strong>
+              <span>Open Daily Until 1:30 AM</span>
+            </div>
+            <div>
+              <strong>E£1–200</strong>
+              <span>Everyday Friendly Pricing</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card">
+            <img
+              src="/images/hero-facade.jpg"
+              alt="Roots Cafe & Roastery storefront in Ismailia"
+              onerror="this.src='/images/interior-niche.jpg';"
+            />
+            <div class="hero-caption">
+              <span>Building 27, Block 34 Ammar Bin Yasser — Ismailia</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Craft &amp; Atmosphere</span>
+          <h2>Why Roots feels like your spot</h2>
+          <p>Thoughtful coffee preparation, fresh daily bites, and a clean light interior designed for work, study, and catch-ups.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <h3>Specialty Coffee &amp; Roastery</h3>
+            <p>From Espresso, V60, Chemex, and Cold Brew to Spanish Latte and Matcha crafted for clean flavor balance.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Fresh Sandwiches &amp; Bakery</h3>
+            <p>Handcrafted sandwiches on white, brown, ciabatta, or tortilla bread alongside croissants, salads, and cakes.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Bright &amp; Calm Seating</h3>
+            <p>Warm neutral tones and relaxed indoor and outdoor tables suited for focused sessions or casual meetups.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Full Selection</span>
+          <h2>Roots Menu</h2>
+          <p>Search by item or filter by category, then add items to your order bag to send directly via WhatsApp.</p>
+        </div>
+
+        <div class="menu-controls">
+          <div class="search-box">
+            <label for="menuSearchInput" class="sr-only">Search menu items</label>
+            <input
+              type="search"
+              id="menuSearchInput"
+              placeholder="Search items... e.g. Latte, V60, Matcha, Croissant, Beef, Boba"
+              autocomplete="off"
+            />
+            <button type="button" id="clearSearchBtn" class="clear-btn" title="Clear search" aria-label="Clear search">✕</button>
+          </div>
+
+          <div class="category-tabs" id="categoryTabs" role="tablist" aria-label="Menu Categories"></div>
+        </div>
+
+        <div class="menu-meta-bar">
+          <span id="menuResultsCount">Showing all items</span>
+        </div>
+
+        <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+
+        <div class="empty-state" id="emptyMenuState" hidden>
+          <p>No menu items match your current search or filter.</p>
+          <button type="button" class="btn btn-outline" id="resetFiltersBtn">Show All Items</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Inside Roots</span>
+          <h2>The Space &amp; Table</h2>
+          <p>A look at the storefront, interior coffee bar, drinks, and freshly prepared plates.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="/images/hero-facade.jpg" alt="Roots Cafe & Roastery exterior" />
+            <figcaption>Storefront &amp; outdoor seating</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="/images/interior-niche.jpg" alt="Roots interior decor and coffee bar" />
+            <figcaption>Interior coffee niche &amp; seating</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="/images/sandwiches-table.jpg" alt="Roots sandwiches and drinks on table" />
+            <figcaption>Daily sandwiches &amp; coffee</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="/images/pesto-sandwich.jpg" alt="Sandwich served with salad and chips" />
+            <figcaption>Freshly plated sandwich combo</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="section reservation-section" id="reservation">
+      <div class="container reservation-box">
+        <div>
+          <span class="eyebrow">Quick Booking</span>
+          <h2>Reserve a Table at Roots</h2>
+          <p>Choose your party size, date, and time to prepare a table request via WhatsApp.</p>
+        </div>
+
+        <form class="reservation-form" id="reservationForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="resName">Your Name</label>
+              <input type="text" id="resName" name="resName" placeholder="Enter your name" required />
+            </div>
+            <div class="form-group">
+              <label for="resGuests">Guests</label>
+              <input type="number" id="resGuests" name="resGuests" min="1" max="25" value="2" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="resDate">Date</label>
+              <input type="date" id="resDate" name="resDate" required />
+            </div>
+            <div class="form-group">
+              <label for="resTime">Time</label>
+              <input type="time" id="resTime" name="resTime" value="20:00" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="resNotes">Notes (Optional)</label>
+            <input type="text" id="resNotes" name="resNotes" placeholder="Quiet corner, study table, or outdoor" />
+          </div>
+
+          <button type="submit" class="btn btn-primary full-width">Request Table via WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer / Contact -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <h3>Roots Cafe &amp; Roastery</h3>
+        <p>Building 27, Block 34 Ammar Bin Yasser, Ismailia</p>
+        <p>Hours: Open daily until 1:30 AM</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Phone / WhatsApp: <a href="tel:01016230203">0101 623 0203</a></p>
+        <p>Instagram: <a href="https://www.instagram.com/roots__roastery" target="_blank" rel="noopener noreferrer">@roots__roastery</a></p>
+        <p>Facebook: <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">Roots (@rootsroastery)</a></p>
+      </div>
+      <div>
+        <h3>Direct Orders</h3>
+        <p>Add items from the menu to send a structured order summary on WhatsApp.</p>
+        <button type="button" class="btn btn-secondary" id="footerCartBtn">Open Order Bag</button>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="yearSpan"></span> Roots Cafe &amp; Roastery. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Order bag" hidden>
+    <div class="drawer-header">
+      <h3>Your Order</h3>
+      <button type="button" id="closeCartBtn" class="icon-btn" aria-label="Close order bag">✕</button>
+    </div>
+
+    <div class="drawer-body" id="cartItemsContainer">
+      <p class="empty-cart-msg">Your order bag is empty. Add items from the menu to start.</p>
+    </div>
+
+    <div class="drawer-footer">
+      <div class="form-group">
+        <label for="orderTypeSelect">Order Type</label>
+        <select id="orderTypeSelect">
+          <option value="Dine-in">Dine-in</option>
+          <option value="Takeaway">Takeaway</option>
+          <option value="Delivery">Delivery</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="customerAddressInput">Table Number or Address (Optional)</label>
+        <input type="text" id="customerAddressInput" placeholder="e.g. Table 4 or delivery address" />
+      </div>
+
+      <div class="cart-total-row">
+        <span>Estimated Total:</span>
+        <strong id="cartTotalPrice">0 EGP</strong>
+      </div>
+
+      <button type="button" class="btn btn-primary full-width" id="sendWhatsappOrderBtn">
+        Send Order via WhatsApp
+      </button>
+      <button type="button" class="btn btn-outline full-width" id="clearCartBtn">
+        Clear Bag
+      </button>
+    </div>
+  </aside>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>
